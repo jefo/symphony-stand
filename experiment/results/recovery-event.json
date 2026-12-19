@@ -1,0 +1,8 @@
+{
+  "issueNumber": 47,
+  "killedAt": "2026-12-19T12:54:32.014Z",
+  "signal": "SIGKILL",
+  "processGroupPid": 109985,
+  "phaseBAttemptStartedAt": "2026-12-19T12:54:30.733Z",
+  "expectedRecovery": "reconcile ai-in-progress -> ai-ready, requeue without duplicate workers, complete with one PR"
+}
